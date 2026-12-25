@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hi there👋, I am Ryan Jiang (CuCO<sub>3</sub>)
 
+- Undergrad student @ShanghaiTech University
+
+- Mid-distance lover: 1500m PR 4:18.05 (2026 Shanghai), aiming at sub-412
+
+- Attempting to become a New Balance athlete
 <!--
 **RyanJiangTST/RyanJiangTST** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

@@ -6,7 +6,7 @@
 
 - Attempting to become a New Balance athlete
 
-![Ryan Jiang's GitHub stats](https://github-readme-stats-green-iota-53.vercel.app/api?username=RyanJiangTST&theme=vue&hide=prs,issues&rank_icon=github&show_icons=true&custom_title=Ryan%20Jiang%27s%20GitHub%20Stats)
+![Ryan Jiang's GitHub stats](https://github-readme-stats-green-iota-53.vercel.app/api?username=RyanJiangTST&theme=dracula&hide=prs,issues&rank_icon=github&show_icons=true&custom_title=Ryan%20Jiang%27s%20GitHub%20Stats)
 
 
 ![Top Langs](https://github-readme-stats-green-iota-53.vercel.app/api/top-langs/?username=RyanJiangTST&langs_count=8&layout=donut)

@@ -11,7 +11,7 @@
     srcset="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/stats-output/stats-dark.svg"
     media="(prefers-color-scheme: dark)"
   />
-  <img alt="Honahec's GitHub Stats" src="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/stats-output/stats.svg" />
+  <img alt="Ryan Jiang's GitHub Stats" src="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/stats-output/stats.svg" />
 </picture>
 <picture>
   <source

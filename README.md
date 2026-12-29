@@ -6,10 +6,26 @@
 
 - Attempting to become a New Balance athlete
 
-![Ryan Jiang's GitHub stats](https://github-readme-stats-green-iota-53.vercel.app/api?username=RyanJiangTST&theme=monokai&hide=prs,issues&rank_icon=github&show_icons=true&custom_title=Ryan%20Jiang%27s%20GitHub%20Stats)
+<picture>
+  <source
+    srcset="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/stats-output/stats-dark.svg"
+    media="(prefers-color-scheme: dark)"
+  />
+  <img alt="Honahec's GitHub Stats" src="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/stats-output/stats.svg" />
+</picture>
+<picture>
+  <source
+    srcset="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/stats-output/top-langs-dark.svg"
+    media="(prefers-color-scheme: dark)"
+  />
+  <img alt="Top Languages" src="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/stats-output/top-langs.svg" />
+</picture>
 
-
-![Top Langs](https://github-readme-stats-green-iota-53.vercel.app/api/top-langs/?username=RyanJiangTST&theme=monokai&langs_count=8&layout=donut)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/output/snake.svg" />
+  <img alt="GitHub Snake" src="https://raw.githubusercontent.com/RyanJiangTST/RyanJiangTST/output/snake.svg" />
+</picture>
 <!--
 **RyanJiangTST/RyanJiangTST** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

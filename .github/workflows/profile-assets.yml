@@ -70,6 +70,7 @@ jobs:
         with:
           target_branch: stats-output
           build_dir: dist/stats
+          keep_history: "true"
           commit_message: Update profile cards
           allow_empty_commit: "false"
         env:
@@ -80,6 +81,7 @@ jobs:
         with:
           target_branch: output
           build_dir: dist/snake
+          keep_history: "true"
           commit_message: Update contribution snakes
           allow_empty_commit: "false"
         env:

@@ -18,7 +18,7 @@
     srcset="https://cdn.jsdelivr.net/gh/RyanJiangTST/RyanJiangTST@stats-output/top-langs-dark.svg"
     media="(prefers-color-scheme: dark)"
   />
-  <img alt="Top Languages" src="https://cdn.jsdelivr.net/gh/RyanJiangTST/RyanJiangTST/stats-output/top-langs.svg" />
+  <img alt="Top Languages" src="https://cdn.jsdelivr.net/gh/RyanJiangTST/RyanJiangTST@stats-output/top-langs.svg" />
 </picture>
 
 <picture>

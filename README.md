@@ -1,10 +1,10 @@
 ## Hi there👋, I am Ryan Jiang (CuCO<sub>3</sub>)
 
-- Undergrad student @ShanghaiTech University
+- Undergrad student at **ShanghaiTech University**
 
-- Mid-distance lover: 1500m PR 4:18.05 (2026 Shanghai), aiming at sub-412
+- Mid-distance lover: **1500m PR 4:18.05** (2026 Shanghai), aiming at sub-412
 
-- Attempting to become a New Balance athlete
+- Attempting to become a **New Balance** athlete
 
 <picture>
   <source
